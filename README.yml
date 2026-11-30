@@ -1,0 +1,26 @@
+name: OpenCode MemPalace
+repo: Delnegend/opencode-mempalace
+tagline: OpenCode 2 plugin for MemPalace memory recall.
+badges:
+  ci: true
+  license: true
+quick_start: |
+  Add the plugin to `opencode.json`:
+
+  ```json
+  {
+    "plugins": ["github:Delnegend/opencode-mempalace#main::path:packages/opencode-plugin"]
+  }
+  ```
+
+  Configure the `mempalace` MCP server under `mcp.servers`, including its URL and `X-MemPalace-Wing` header. Set `MEMPALACE_MCP_HTTP_TOKEN` in the environment.
+highlights:
+  - Recalls MemPalace memories once per session and fails open if the service is unavailable.
+  - Treats recalled memories as untrusted context and does not automatically save conversations.
+documentation:
+  architecture: ""
+  development: ""
+  deployment: ""
+license:
+  type: [MIT]
+  holder: Delnegend
