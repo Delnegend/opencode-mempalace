@@ -28,11 +28,13 @@ Configure the `mempalace` MCP server under `mcp.servers`, including its URL and 
 - Recalls MemPalace memories once per session and fails open if the service is unavailable.
 - Treats recalled memories as untrusted context and does not automatically save conversations.
 
-## Documentation
+## Architecture
 
-- **[Architecture](docs/architecture.md)**
-- **[Development](docs/development.md)**
-- **[Deployment](docs/deployment.md)**
+The server plugin reads the configured MemPalace endpoint and wing, then injects best-effort recall into OpenCode sessions. Memories are untrusted context; saving is explicit.
+
+## Development
+
+Install Bun and just, then run `just check` to test the plugin.
 
 ## License
 

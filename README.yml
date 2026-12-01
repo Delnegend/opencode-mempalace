@@ -17,10 +17,13 @@ quick_start: |
 highlights:
   - Recalls MemPalace memories once per session and fails open if the service is unavailable.
   - Treats recalled memories as untrusted context and does not automatically save conversations.
-documentation:
-  architecture: ""
-  development: ""
-  deployment: ""
+sections:
+  - title: Architecture
+    content: |
+      The server plugin reads the configured MemPalace endpoint and wing, then injects best-effort recall into OpenCode sessions. Memories are untrusted context; saving is explicit.
+  - title: Development
+    content: |
+      Install Bun and just, then run `just check` to test the plugin.
 license:
   type: [MIT]
   holder: Delnegend
