@@ -25,7 +25,7 @@ Configure the `mempalace` MCP server under `mcp.servers`, including its URL and 
 
 ## Highlights
 
-- Recalls MemPalace memories once per session and fails open if the service is unavailable.
+- Recalls MemPalace memories once per session and fails open with a warning toast if the service is unavailable.
 - Treats recalled memories as untrusted context and does not automatically save conversations.
 
 ## Architecture

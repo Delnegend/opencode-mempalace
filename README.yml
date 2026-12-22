@@ -15,7 +15,7 @@ quick_start: |
 
   Configure the `mempalace` MCP server under `mcp.servers`, including its URL and `X-MemPalace-Wing` header. Set `MEMPALACE_MCP_HTTP_TOKEN` in the environment.
 highlights:
-  - Recalls MemPalace memories once per session and fails open if the service is unavailable.
+  - Recalls MemPalace memories once per session and fails open with a warning toast if the service is unavailable.
   - Treats recalled memories as untrusted context and does not automatically save conversations.
 sections:
   - title: Architecture
